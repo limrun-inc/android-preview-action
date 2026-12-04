@@ -1,3 +1,5 @@
+![Limrun Android preview action](https://raw.githubusercontent.com/limrun-inc/android-preview-action/main/.github/cover.png)
+
 # Android previews for pull requests
 
 Build an Android app on a temporary [Limrun](https://limrun.com) Gradle sandbox
